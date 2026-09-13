@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chandrashekhararao Kulkarni — Physics, scientific computing, numerical simulation and software projects." />
+  <meta name="theme-color" content="#0d1210" />
+  <title>Chandrashekhararao Kulkarni | Computational Physics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="mark" href="#top" aria-label="Back to top">CK</a>
+    <nav aria-label="Primary navigation">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#profile">Profile</a>
+      <a class="nav-cta" href="mailto:chandukulkarni2004@gmail.com">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> Physics · Scientific Computing · Software</div>
+        <h1>Chandrashekhararao<br><span>Kulkarni</span></h1>
+        <p class="hero-lead">
+          M.Sc. Physics student at LMU Munich, working at the intersection of
+          <strong>numerical simulation</strong>, <strong>computational physics</strong> and
+          <strong>scientific software</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#research">Explore research <span>↘</span></a>
+          <a class="button ghost" href="https://github.com/CSK152004" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      
+        <div class="hero-photo">
+    <img src="assets/img.png" alt="Chandrashekhararao Kulkarni">
+	</div>
+          
+    </section>
+
+    <section id="research" class="section shell">
+      <div class="section-head reveal">
+        <span class="index mono">01</span>
+        <div>
+          <p class="kicker mono">BACHELOR'S THESIS · LMU MUNICH · 2026</p>
+          <h2>Computational astrophysics<br>at LMU Munich.</h2>
+        </div>
+      </div>
+
+      <article class="thesis-card reveal">
+        <div class="thesis-intro">
+          <div class="thesis-institution">
+            <div class="institution-mark">LMU</div>
+            <div>
+              <span class="mono institution-label">LUDWIG-MAXIMILIANS-UNIVERSITÄT MÜNCHEN</span>
+              <strong>B.Sc. Physics · Bachelor's Thesis · July 2026</strong>
+            </div>
+          </div>
+
+          <h3>From Clouds to Proto-Brown Dwarfs:<br>Simulating the Formation of the Lowest-Mass Objects</h3>
+
+          <p>
+            I studied the gravitational collapse and early evolution of very-low-mass molecular cloud cores
+            using one-dimensional radiation-hydrodynamic simulations with <strong>PLUTO</strong>, extending
+            collapse calculations into the proto-brown-dwarf regime. 
+          </p>
+          
+          <p>
+  Simulation outputs were analysed with Python using PyPLUTO, NumPy and Matplotlib,
+  including diagnostics for first- and second-core formation, accretion shocks and thermodynamic evolution.
+</p>
+
+          <div class="thesis-supervisors">
+            <span class="mono">SUPERVISED AT LMU BY</span>
+            <div class="supervisor-row">
+              <div><strong>Prof. Dr. Til Birnstiel</strong><span>Supervisor</span></div>
+              <div><strong>Dr. Asmita Bhandare</strong><span>Supervisor / Mentor</span></div>
+            </div>
+          </div>
+
+<div class="tags">
+  <span>Radiation Hydrodynamics</span>
+  <span>PLUTO</span>
+  <span>Python</span>
+  <span>PyPLUTO</span>
+  <span>NumPy</span>
+  <span>Matplotlib</span>
+  <span>Star Formation</span>
+  <span>Proto-Brown Dwarfs</span>
+</div>
+
+          <a class="text-link" href="assets/bachelor-thesis.pdf" target="_blank" rel="noreferrer">Read thesis PDF ↗</a>
+        </div>
+
+        <div class="thesis-visuals">
+          <figure class="science-visual visual-main">
+            <img src="assets/brown-dwarf-2d-zoom.gif"
+                 alt="Animated comparison of 2D proto-brown-dwarf simulations at 11 AU and 0.05 AU scales">
+            <figcaption>
+              <span><strong>2D collapse structure</strong> · zoomed-out ↔ zoomed-in</span>
+              <small>Density, temperature, velocity and rotational support</small>
+            </figcaption>
+          </figure>
+
+          <figure class="science-visual">
+            <video class="science-video" autoplay muted loop playsinline preload="auto">
+              <source src="assets/radial-velocity-animation.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span><strong>1D radial evolution</strong> · simulation animation</span>
+              <small>Radial velocity profile evolving with time</small>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+<section id="projects" class="section projects-section">
+      <div class="shell">
+        <div class="section-head reveal">
+          <span class="index mono">02</span>
+          <div>
+            <p class="kicker mono">SELECTED PROJECTS</p>
+            <h2>Physics ideas,<br>turned into software.</h2>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-top">
+              <span class="mono">01 / PHYSICS GAME</span>
+              <a class="project-arrow"
+                 href="https://play.google.com/store/apps/details?id=com.csk.quantumtunnelinggame"
+                 target="_blank"
+                 rel="noreferrer">↗</a>
+            </div>
+
+            <div class="project-video-wrap">
+              <video id="quantum-preview"
+                     class="project-video"
+                     muted
+                     playsinline
+                     preload="auto"
+                     poster="assets/quantum-poster.jpg">
+                <source src="assets/quantum-escape-7s.mp4" type="video/mp4">
+              </video>
+            </div>
+
+            <h3>Quantum Escape: Tunneling</h3>
+
+            <p>
+              A physics puzzle game built around tunneling, resonance,
+              electric and magnetic fields, with 24 levels across three worlds.
+            </p>
+
+            <div class="tags small">
+              <span>Godot</span>
+              <span>GDScript</span>
+              <span>Quantum Physics</span>
+            </div>
+
+            <a class="project-play-link"
+               href="https://play.google.com/store/apps/details?id=com.csk.quantumtunnelinggame"
+               target="_blank"
+               rel="noreferrer">
+              View on Google Play ↗
+            </a>
+          </article>
+
+          <a class="project-card reveal" data-delay="80"
+             href="https://play.google.com/store/apps/dev?id=8941522973837081313"
+             target="_blank" rel="noreferrer">
+            <div class="project-top">
+              <span class="mono">02 / ANDROID DEVELOPMENT</span><span>↗</span>
+            </div>
+
+            <div class="dev-stack" aria-label="Development stack">
+              <div class="dev-tool">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg"
+                     alt="Godot logo">
+                <div>
+                  <strong>Godot</strong>
+                  <span>GDScript · Game & app development</span>
+                </div>
+              </div>
+
+              <div class="dev-tool">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg"
+                     alt="Android Studio logo">
+                <div>
+                  <strong>Android Studio</strong>
+                  <span>Android builds · SDK integration</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>ChanduGames</h3>
+            <p>
+              Independent Android development from concept to release:
+              physics games, educational apps, utilities and experiments.
+            </p>
+
+            <div class="tags small">
+              <span>Godot</span><span>GDScript</span><span>Android Studio</span><span>Publishing</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" data-delay="140"
+             href="https://sites.google.com/view/chandugames"
+             target="_blank" rel="noreferrer">
+            <div class="project-top">
+              <span class="mono">03 / APP PORTFOLIO</span><span>↗</span>
+            </div>
+
+            <div class="app-icon-showcase" aria-label="Selected app icons">
+              <div class="app-icon-tile tile-1">
+                <img src="assets/app-quantum-escape.jpg" alt="Quantum Escape">
+              </div>
+              <div class="app-icon-tile tile-2">
+                <img src="assets/app-element-fusion.jpg" alt="Element Fusion">
+              </div>
+              <div class="app-icon-tile tile-3">
+                <img src="assets/app-gettheflags2.jpg" alt="GetTheFlags 2">
+              </div>
+              <div class="app-icon-tile tile-4">
+                <img src="assets/app-calculator.jpg" alt="Scientific calculator app">
+              </div>
+              <div class="app-icon-tile tile-5">
+                <img src="assets/app-space-quiz.jpg" alt="Space Quiz">
+              </div>
+            </div>
+
+            <h3>App Portfolio</h3>
+            <p>
+              Browse selected Android projects, including physics games,
+              educational quizzes, science apps and utilities.
+            </p>
+
+            <div class="tags small">
+              <span>25+ Apps</span><span>Google Play</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="section shell">
+      <div class="section-head reveal">
+        <span class="index mono">03</span>
+        <div>
+          <p class="kicker mono">PROFILE</p>
+          <h2>Physics first.<br>Code as a tool.</h2>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+
+  <div class="profile-copy reveal">
+    <p class="large-copy">
+      I like problems where a physical model can be translated into an algorithm,
+      explored numerically and made visible through software.
+    </p>
+
+    <p>
+      After completing my B.Sc. in Physics at LMU Munich in 2026, I am continuing
+      with an M.Sc. in Physics. My background combines computational physics,
+      numerical simulation and scientific software, with experience ranging from
+      radiation-hydrodynamic simulations in astrophysics to independently developing
+      and publishing Android applications.
+    </p>
+
+    <div class="cv-actions">
+      <a class="button primary"
+         href="assets/CV_Eng.pdf"
+         target="_blank" 
+         rel="noreferrer">
+         
+        CV · English ↗
+      </a>
+
+      <a class="button ghost"
+         href="assets/CV.pdf"
+         target="_blank"
+         rel="noreferrer">
+        Lebenslauf · Deutsch ↗
+      </a>
+    </div>
+  </div>
+
+  <div class="skill-columns reveal" data-delay="100">
+    <div>
+      <p class="mono skill-title">COMPUTING</p>
+      <ul>
+        <li>Python · NumPy · Matplotlib</li>
+        <li>Scientific Computing · Data Analysis</li>
+        <li>PLUTO · PyPLUTO · VisIt</li>
+        <li>Git · Linux · LaTeX</li>
+        <li>Godot · GDScript · Android</li>
+        <li>C++ fundamentals</li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="mono skill-title">PHYSICS</p>
+      <ul>
+        <li>Numerical Simulation</li>
+        <li>Radiation Hydrodynamics</li>
+        <li>Computational Astrophysics</li>
+        <li>Quantum Mechanics</li>
+        <li>Solid-State Physics</li>
+        <li>Statistical Physics</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+    </section>
+
+    <section class="contact-section">
+      <div class="shell contact-inner reveal">
+        <p class="kicker mono">CONTACT</p>
+        <h2>Research, code,<br>or something in between?</h2>
+        <div class="contact-links">
+          <a href="mailto:chandukulkarni2004@gmail.com">Email ↗</a>
+          <a href="https://github.com/CSK152004" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/chandrashekhararao-kulkarni-3130983b4/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://sites.google.com/view/chandugames" target="_blank" rel="noreferrer">ChanduGames ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span>© <span id="year"></span> Chandrashekhararao Kulkarni</span>
+    <span class="mono">MUNICH · GERMANY</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
